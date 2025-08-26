@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title data-i18n="pageTitle">Staff • Ura Institute</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">≋</span>
+      <span class="brand-text" data-i18n="brandName">Ura Institute</span>
+    </a>
+    <button class="menu-toggle" aria-label="Open menu" id="menuToggle">☰</button>
+    <nav id="menu">
+      <a href="index.html" class="" data-i18n="nav.home">Home</a>
+      <a href="about.html" class="" data-i18n="nav.about">About</a>
+      <a href="fields.html" class="" data-i18n="nav.fields">Fields</a>
+      <a href="staff.html" class="active" data-i18n="nav.staff">Staff</a>
+      <a href="contact.html" class="" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="lang-switch">
+      <button id="lang-en" aria-pressed="true">EN</button>
+      <button id="lang-sq" aria-pressed="false">AL</button>
+    </div>
+  </div>
+</header>
+
+<main class="main container">
+
+<section class="page-header">
+  <h1 data-i18n="staff.title">Our Team</h1>
+  <p class="lead" data-i18n="staff.intro">A small, multidisciplinary team with experience across research, program design, and field implementation.</p>
+</section>
+
+<section class="staff-grid">
+  <article class="person">
+    <img src="assets/img/placeholder-person.svg" alt="" />
+    <h3>Arta D.</h3>
+    <p class="role" data-i18n="staff.role1">Director</p>
+    <p data-i18n="staff.bio1">Leads strategy and partnerships; background in governance and civil society.</p>
+  </article>
+  <article class="person">
+    <img src="assets/img/placeholder-person.svg" alt="" />
+    <h3>Ilir H.</h3>
+    <p class="role" data-i18n="staff.role2">Research Lead</p>
+    <p data-i18n="staff.bio2">Quantitative and qualitative research across youth, labor, and education.</p>
+  </article>
+  <article class="person">
+    <img src="assets/img/placeholder-person.svg" alt="" />
+    <h3>Alma K.</h3>
+    <p class="role" data-i18n="staff.role3">Programs</p>
+    <p data-i18n="staff.bio3">Manages pilots and training programs with community partners.</p>
+  </article>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="brand footer-brand">
+        <span class="brand-mark" aria-hidden="true">≋</span>
+        <span class="brand-text" data-i18n="brandName">Ura Institute</span>
+      </div>
+      <p class="small" data-i18n="tagline">Independent policy research and public interest analysis.</p>
+    </div>
+    <div>
+      <h4 data-i18n="footer.quickLinks">Quick links</h4>
+      <ul>
+        <li><a href="about.html" data-i18n="nav.about">About</a></li>
+        <li><a href="fields.html" data-i18n="nav.fields">Fields</a></li>
+        <li><a href="staff.html" data-i18n="nav.staff">Staff</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-i18n="footer.contact">Contact</h4>
+      <p><span data-i18n="contact.addressLabel">Address:</span> <span data-i18n="contact.addressValue">Rr. Kryesore, Pejë 30000</span></p>
+      <p><span data-i18n="contact.emailLabel">Email:</span> <a href="mailto:info@ura.org">info@ura.org</a></p>
+    </div>
+  </div>
+  <div class="container footnote">
+    <p class="small">© <span id="year"></span> <span data-i18n="brandName">Ura Institute</span>. <span data-i18n="rights">All rights reserved.</span></p>
+  </div>
+</footer>
+
+<script src="assets/js/lang.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title data-i18n="pageTitle">Home • Ura Institute</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">≋</span>
+      <span class="brand-text" data-i18n="brandName">Ura Institute</span>
+    </a>
+    <button class="menu-toggle" aria-label="Open menu" id="menuToggle">☰</button>
+    <nav id="menu">
+      <a href="index.html" class="active" data-i18n="nav.home">Home</a>
+      <a href="about.html" class="" data-i18n="nav.about">About</a>
+      <a href="fields.html" class="" data-i18n="nav.fields">Fields</a>
+      <a href="staff.html" class="" data-i18n="nav.staff">Staff</a>
+      <a href="contact.html" class="" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="lang-switch">
+      <button id="lang-en" aria-pressed="true">EN</button>
+      <button id="lang-sq" aria-pressed="false">AL</button>
+    </div>
+  </div>
+</header>
+
+<main class="main container">
+
+<section class="hero">
+  <div class="hero-content">
+    <h1 data-i18n="home.heroTitle">Evidence for better policy.</h1>
+    <p class="lead" data-i18n="home.heroText">We are a nonpartisan think tank based in Peja, Kosovo, producing independent research to inform public debate and decision‑making.</p>
+    <div class="cta-row">
+      <a class="btn primary" href="fields.html" data-i18n="home.ctaPrimary">Explore our fields</a>
+      <a class="btn outline" href="about.html" data-i18n="home.ctaSecondary">Learn about us</a>
+    </div>
+  </div>
+  <img class="hero-img" src="assets/img/placeholder-bridge.svg" alt="Stylized bridge illustration" />
+</section>
+
+<section class="trust">
+  <div class="trust-grid">
+    <div class="trust-card">
+      <h3 data-i18n="home.card1Title">Independent</h3>
+      <p data-i18n="home.card1Text">Our funding and governance ensure editorial independence and methodological rigor.</p>
+    </div>
+    <div class="trust-card">
+      <h3 data-i18n="home.card2Title">Local expertise</h3>
+      <p data-i18n="home.card2Text">We combine field knowledge in Peja and Rugova with regional policy experience.</p>
+    </div>
+    <div class="trust-card">
+      <h3 data-i18n="home.card3Title">Open access</h3>
+      <p data-i18n="home.card3Text">We publish our reports freely for the public, media, and decision‑makers.</p>
+    </div>
+  </div>
+</section>
+
+<section class="highlight">
+  <div class="highlight-inner">
+    <h2 data-i18n="home.highlightTitle">Current focus</h2>
+    <ul class="bullet-grid">
+      <li data-i18n="home.focus1">Youth employment & skills for green transition</li>
+      <li data-i18n="home.focus2">Sustainable tourism and protected areas</li>
+      <li data-i18n="home.focus3">Local governance & civic engagement</li>
+      <li data-i18n="home.focus4">Economic inclusion & SMEs</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="brand footer-brand">
+        <span class="brand-mark" aria-hidden="true">≋</span>
+        <span class="brand-text" data-i18n="brandName">Ura Institute</span>
+      </div>
+      <p class="small" data-i18n="tagline">Independent policy research and public interest analysis.</p>
+    </div>
+    <div>
+      <h4 data-i18n="footer.quickLinks">Quick links</h4>
+      <ul>
+        <li><a href="about.html" data-i18n="nav.about">About</a></li>
+        <li><a href="fields.html" data-i18n="nav.fields">Fields</a></li>
+        <li><a href="staff.html" data-i18n="nav.staff">Staff</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-i18n="footer.contact">Contact</h4>
+      <p><span data-i18n="contact.addressLabel">Address:</span> <span data-i18n="contact.addressValue">Rr. Kryesore, Pejë 30000</span></p>
+      <p><span data-i18n="contact.emailLabel">Email:</span> <a href="mailto:info@ura.org">info@ura.org</a></p>
+    </div>
+  </div>
+  <div class="container footnote">
+    <p class="small">© <span id="year"></span> <span data-i18n="brandName">Ura Institute</span>. <span data-i18n="rights">All rights reserved.</span></p>
+  </div>
+</footer>
+
+<script src="assets/js/lang.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
